@@ -227,6 +227,20 @@ export const TRACKS: Record<string, TrackConfig> = {
       I: "Interview",
     },
   },
+  G0: {
+    title: "Definitions",
+    sections: {
+      P: "Python",
+      L: "LLMs",
+      R: "RAG",
+      A: "Agents",
+      B: "Backend",
+      E: "Evals",
+      S: "Security",
+      D: "Deployment",
+      Y: "System design",
+    },
+  },
   G1: {
     title: "Basics: Python for AI",
     sections: {
